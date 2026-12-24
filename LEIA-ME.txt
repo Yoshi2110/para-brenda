@@ -1,0 +1,30 @@
+====================================================
+PROJETO VS CODE - SITE PARA BRENDA (9 TELAS - PC)
+====================================================
+
+1. EXTRAIA esta pasta (ParaBrenda_VSCode.zip) no seu computador.
+2. Abra o VS Code -> File -> Open Folder... -> selecione a pasta ParaBrenda_VSCode.
+3. Coloque TODOS os seus arquivos de mídia NA RAIZ da pasta ParaBrenda_VSCode (junto com o index.html):
+
+   MÚSICAS (.mp3):
+   - motor_y_motivo.mp3
+   - tiroteo_remix.mp3
+   - amor.mp3
+   - perdoname.mp3
+
+   VÍDEOS (.mp4):
+   - ze_vaqueiro.mp4  (Tela 8)
+   - video_1.mp4      (Tela 9 - 1º vídeo)
+   - video_2.mp4      (Tela 9 - 2º vídeo)
+
+   FOTOS (.jpg):
+   - 1000016101.jpg até 1000016120.jpg
+
+4. Para colocar os SEUS textos exatos:
+   Abra o arquivo index.html no VS Code e procure por:
+   "COLE AQUI O SEU TEXTO DA TELA"
+   Substitua pelos seus textos originais e salve (Ctrl + S).
+
+5. Para testar no PC:
+   - Dê dois cliques em index.html (ou use a extensão Live Server no VS Code).
+   - Depois de testar tudo, clique com o botão direito na pasta ParaBrenda_VSCode -> Compactar para arquivo ZIP para enviar para a Brenda!
